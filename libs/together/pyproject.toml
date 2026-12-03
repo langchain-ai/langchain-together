@@ -19,7 +19,7 @@ disallow_untyped_defs = "True"
 "Release Notes" = "https://github.com/langchain-ai/langchain-together/releases"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 langchain-openai = ">=1.1.12,<2"
 langchain-core = ">=1.2.22,<2"
 typing-extensions = ">=4.15"
